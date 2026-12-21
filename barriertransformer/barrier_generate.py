@@ -8,7 +8,6 @@ import ast
 import os
 
 
-
 # System prompts
 
 sys_prompt_old = (
@@ -641,6 +640,9 @@ def extract_barrier(
         options={"temperature": 0},
     )
 
+    # printing ollama output for debugging qwen errors
+    # print(response)
+
     validated = barrier_model.model_validate_json(response.message.content)
     return list(validated.model_dump().values())
 
@@ -764,4 +766,3 @@ def load_barriers_from_csv(folder, filename):
     print(f"wb_min: {wb_min}, wb_max: {wb_max}")
 
     return pos_min, pos_max, wb_min, wb_max
-
