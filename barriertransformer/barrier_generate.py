@@ -230,7 +230,6 @@ OUTPUT — respond ONLY with JSON:
 }
 """
 
-
 # sys_prompt_new_with_example = """You are a robotics safety expert for the Franka Emika Panda robot arm. Generate TWO minimal
 # axis-aligned safety barriers for a sinusoidal tracking task.
 
